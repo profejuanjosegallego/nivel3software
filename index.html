@@ -1,1153 +1,1459 @@
 <!doctype html>
 <html lang="es">
-  <head>
-    <meta charset="utf-8" />
-    <title>Plan de sesiones – Front (React) y Back (Spring)</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link rel="shortcut icon" href="./number-3.png" type="image/x-icon">
-  </head>
-  <body class="bg-light">
-    <div class="container py-4">
-      <h1 class="mb-1 text-center">Plan de sesiones nivel 3</h1>
-      <p class="text-center text-muted mb-4">Frontend (React) + Backend (Spring Boot)</p>
-      <div class="row justify-content-center my-4">
-        <div class="col-6">
-            <img src="./imagen.jpg" alt="foto" class="img-fluid">
-        </div>
+
+<head>
+  <meta charset="utf-8" />
+  <title>Plan de sesiones – Front (React), Back (Spring) y Nuevas Tecnologías</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="shortcut icon" href="./number-3.png" type="image/x-icon" />
+</head>
+
+<body class="bg-light">
+  <div class="container py-4">
+    <h1 class="mb-1 text-center">Plan de sesiones nivel 3</h1>
+    <p class="text-center text-muted mb-4">
+      Frontend (React) + Backend (Spring Boot) + Nuevas Tecnologías (Python–Pandas)
+    </p>
+
+    <div class="row justify-content-center my-4">
+      <div class="col-6">
+        <img src="./imagen.jpg" alt="foto" class="img-fluid" />
       </div>
-      <!-- Objetivos generales -->
-      <div class="row mb-4">
-        <div class="col-md-6">
-          <div class="card shadow-sm mb-3">
-            <div class="card-body">
-              <h5 class="card-title">Objetivo general – Curso React</h5>
-              <p class="mb-0">
-                Construir una SPA en React con diseño UI básico, formularios controlados,
-                enrutamiento público/privado y consumo de datos primero desde un mock (json-server) y
-                posteriormente desde el API real en Spring Boot.
-              </p>
-              <div class="ratio ratio-16x9">
-                <iframe width="560" height="315" src="https://www.youtube.com/embed/L9YypYUtUGw?si=_V9lvSC4Fju3eNeY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </div>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6">
-          <div class="card shadow-sm mb-3">
-            <div class="card-body">
-              <h5 class="card-title">Objetivo general – Curso Spring Boot</h5>
-              <p class="mb-0">
-                Diseñar y exponer una API REST completa para la gestión de usuarios y cursos, con
-                entidades JPA, consultas personalizadas, DTOs y controladores, lista para ser
-                consumida por el frontend.
-              </p>
-              <div class="ratio ratio-16x9">
-                <iframe
-                src="https://www.youtube.com/embed/EHQeQUtOAws?si=T5lOUj5DF8GQ_dTh"
-                title="YouTube video player"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowfullscreen
-                ></iframe>
-            </div>
-            </div>
+    </div>
+
+    <!-- Objetivos generales -->
+    <div class="row mb-4">
+      <div class="col-md-4">
+        <div class="card shadow-sm mb-3">
+          <div class="card-body">
+            <h5 class="card-title">Objetivo general – Curso React</h5>
+            <p class="mb-3">
+              Construir una SPA en React con diseño UI básico, formularios controlados,
+              enrutamiento público/privado y consumo de datos primero desde un mock (json-server) y
+              posteriormente desde el API real en Spring Boot.
+            </p>
+           
           </div>
         </div>
       </div>
 
-      <!-- Momentos -->
-      <div class="alert alert-success mb-4">
-        <p class="fw-bold">Fases de desarrollo durante las 18 semanas: </p>
-        <strong>Momento 1 (diseño):</strong> en <u>front</u> se deja lista la UX/UI, estilos y formularios
-        basados en los datos del back; en <u>back</u> se tienen listas las entidades, conexión a BD y repositorios
-        con consultas personalizadas.<br />
-        <strong>Momento 2 (simulación):</strong> en <u>front</u> se simula con json-server y se crean services con
-        <code>fetch</code>, se capturan datos y se mapean con rutas; en <u>back</u> ya están DTO, mappers, servicios y
-        controladores.<br />
-        <strong>Momento 3 (integración):</strong> en <u>back</u> se prueban endpoints, se documenta y se pasa al front; en
-        <u>front</u> se reemplaza el mock por el API real.
+      <div class="col-md-4">
+        <div class="card shadow-sm mb-3">
+          <div class="card-body">
+            <h5 class="card-title">Objetivo general – Curso Spring Boot</h5>
+            <p class="mb-3">
+              Diseñar y exponer una API REST completa para la gestión de usuarios y cursos, con
+              entidades JPA, consultas personalizadas, DTOs y controladores, lista para ser
+              consumida por el frontend.
+            </p>
+            
+          </div>
+        </div>
       </div>
 
-      <div class="accordion" id="accordionCursos">
-        <!-- Curso React -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="headingReact">
-            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#cursoReact" aria-expanded="true" aria-controls="cursoReact">
-              Curso 1 – React y consumo de API
-            </button>
-          </h2>
-          <div id="cursoReact" class="accordion-collapse collapse show" aria-labelledby="headingReact" data-bs-parent="#accordionCursos">
-            <div class="accordion-body">
+      <!-- NUEVA CARD: Nuevas Tecnologías -->
+      <div class="col-md-4">
+        <div class="card shadow-sm mb-3">
+          <div class="card-body">
+            <h5 class="card-title">Objetivo general – Nuevas Tecnologías (Python–Pandas)</h5>
+            <p class="mb-0">
+              Analizar, transformar y visualizar datos obtenidos del proyecto integrador utilizando
+              Python, Pandas y librerías de visualización, para generar reportes y dashboards que
+              apoyen la toma de decisiones y se integren con el backend y el frontend.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
 
-              <div class="accordion" id="accordionReactSesiones">
-                <!-- M1 -->
-                <div class="alert alert-secondary small">
-                  <strong>Momento 1 (Front):</strong> UX/UI, formularios y rutas pensadas según el modelo del back.
-                </div>
+    <!-- Momentos -->
+    <div class="alert alert-success mb-4">
+      <p class="fw-bold">Fases de desarrollo durante las 18 semanas:</p>
+      <strong>Momento 1 (diseño):</strong> en <u>front</u> se deja lista la UX/UI, estilos y formularios
+      basados en los datos del back; en <u>back</u> se tienen listas las entidades, conexión a BD y repositorios
+      con consultas personalizadas; en <u>Nuevas Tecnologías</u> se afianzan fundamentos de Python, Git y
+      entornos virtuales.<br />
+      <strong>Momento 2 (simulación):</strong> en <u>front</u> se simula con json-server y se crean services con
+      <code>fetch</code>, se capturan datos y se mapean con rutas; en <u>back</u> ya están DTO, mappers, servicios y
+      controladores; en <u>Nuevas Tecnologías</u> se limpia, transforma y explora la información con Pandas.<br />
+      <strong>Momento 3 (integración):</strong> en <u>back</u> se prueban endpoints, se documenta y se pasa al front; en
+      <u>front</u> se reemplaza el mock por el API real; en <u>Nuevas Tecnologías</u> se generan visualizaciones,
+      reportes y se integran resultados con el proyecto completo.
+    </div>
 
-                <!-- Sesiones 1-6 -->
-                <!-- ... (mismas sesiones de antes) ... -->
-                <!-- Para abreviar, se mantienen igual que en la versión anterior -->
+    <div class="accordion" id="accordionCursos">
+      <!-- Curso React -->
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingReact">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#cursoReact"
+            aria-expanded="true" aria-controls="cursoReact">
+            Curso 1 – React y consumo de API
+          </button>
+        </h2>
+        <div id="cursoReact" class="accordion-collapse collapse show" aria-labelledby="headingReact"
+          data-bs-parent="#accordionCursos">
+          <div class="accordion-body">
+            <div class="accordion" id="accordionReactSesiones">
+              <!-- M1 -->
+              <div class="alert alert-secondary small">
+                <strong>Momento 1 (Front):</strong> UX/UI, formularios y rutas pensadas según el modelo del back.
+              </div>
 
-                <!-- SESIÓN 1 -->
-                <div class="accordion-item">
-                  <h2 class="accordion-header" id="r-s1-h">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#r-s1" aria-expanded="false" aria-controls="r-s1">
-                      SESIÓN 1 – Repasar funciones
-                    </button>
-                  </h2>
-                  <div id="r-s1" class="accordion-collapse collapse" aria-labelledby="r-s1-h" data-bs-parent="#accordionReactSesiones">
-                    <div class="accordion-body">
-                      <p><strong>Objetivo:</strong> refrescar sintaxis básica de JS para poder escribir componentes sin dolor.</p>
-                      <ul>
-                        <li>Funciones en JS</li>
-                        <li>Parámetros y retorno</li>
-                        <li>Arrow functions aplicadas a callbacks (map, filter)</li>
-                      </ul>
-                    </div>
+              <!-- SESIÓN 1 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="r-s1-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#r-s1" aria-expanded="false" aria-controls="r-s1">
+                    SESIÓN 1 – Repasar funciones
+                  </button>
+                </h2>
+                <div id="r-s1" class="accordion-collapse collapse" aria-labelledby="r-s1-h"
+                  data-bs-parent="#accordionReactSesiones">
+                  <div class="accordion-body">
+                    <p>
+                      <strong>Objetivo:</strong> refrescar sintaxis básica de JS para poder escribir componentes sin
+                      dolor.
+                    </p>
+                    <ul>
+                      <li>Funciones en JS</li>
+                      <li>Parámetros y retorno</li>
+                      <li>Arrow functions aplicadas a callbacks (map, filter)</li>
+                    </ul>
                   </div>
                 </div>
+              </div>
 
-                <!-- SESIÓN 2 -->
-                <div class="accordion-item">
-                  <h2 class="accordion-header" id="r-s2-h">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#r-s2" aria-expanded="false" aria-controls="r-s2">
-                      SESIÓN 2 – Repaso rápido de objetos y arrays
-                    </button>
-                  </h2>
-                  <div id="r-s2" class="accordion-collapse collapse" aria-labelledby="r-s2-h" data-bs-parent="#accordionReactSesiones">
-                    <div class="accordion-body">
-                      <p><strong>Objetivo:</strong> manejar estructuras que luego se van a mapear en React.</p>
-                      <ul>
-                        <li>Objetos y punto vs corchetes</li>
-                        <li>Arrays y métodos (map, filter, find,etc)</li>
-                        <li>Destructuring y spread básico</li>
-                      </ul>
-                    </div>
+              <!-- SESIÓN 2 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="r-s2-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#r-s2" aria-expanded="false" aria-controls="r-s2">
+                    SESIÓN 2 – Repaso rápido de objetos y arrays
+                  </button>
+                </h2>
+                <div id="r-s2" class="accordion-collapse collapse" aria-labelledby="r-s2-h"
+                  data-bs-parent="#accordionReactSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> manejar estructuras que luego se van a mapear en React.</p>
+                    <ul>
+                      <li>Objetos y punto vs corchetes</li>
+                      <li>Arrays y métodos (map, filter, find,etc)</li>
+                      <li>Destructuring y spread básico</li>
+                    </ul>
                   </div>
                 </div>
+              </div>
 
-                <!-- SESIÓN 3 -->
-                <div class="accordion-item">
-                  <h2 class="accordion-header" id="r-s3-h">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#r-s3" aria-expanded="false" aria-controls="r-s3">
-                      SESIÓN 3 – ¿Qué es React y por qué lo usamos?
-                    </button>
-                  </h2>
-                  <div id="r-s3" class="accordion-collapse collapse" aria-labelledby="r-s3-h" data-bs-parent="#accordionReactSesiones">
-                    <div class="accordion-body">
-                      <p><strong>Objetivo:</strong> entender el modelo de componentes y el render basado en estado.</p>
-                      <ul>
-                        <li>SPA</li>
-                        <li>Componentes y JSX</li>
-                        <li>create-vite + árbol de archivos</li>
-                      </ul>
-                    </div>
+              <!-- SESIÓN 3 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="r-s3-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#r-s3" aria-expanded="false" aria-controls="r-s3">
+                    SESIÓN 3 – ¿Qué es React y por qué lo usamos?
+                  </button>
+                </h2>
+                <div id="r-s3" class="accordion-collapse collapse" aria-labelledby="r-s3-h"
+                  data-bs-parent="#accordionReactSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> entender el modelo de componentes y el render basado en estado.</p>
+                    <ul>
+                      <li>SPA</li>
+                      <li>Componentes y JSX</li>
+                      <li>create-vite + árbol de archivos</li>
+                    </ul>
                   </div>
                 </div>
+              </div>
 
-                <!-- SESIÓN 4 -->
-                <div class="accordion-item">
-                  <h2 class="accordion-header" id="r-s4-h">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#r-s4" aria-expanded="false" aria-controls="r-s4">
-                      SESIÓN 4 – Estructura del proyecto y arquitectura de carpetas
-                    </button>
-                  </h2>
-                  <div id="r-s4" class="accordion-collapse collapse" aria-labelledby="r-s4-h" data-bs-parent="#accordionReactSesiones">
-                    <div class="accordion-body">
-                      <p><strong>Objetivo:</strong> organizar <code>src</code> en pages, components, router, services.</p>
-                      <ul>
-                        <li>pages vs components</li>
-                        <li>layout y rutas</li>
-                        <li>dónde va json-server (fuera de <code>src</code>)</li>
-                      </ul>
-                    </div>
+              <!-- SESIÓN 4 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="r-s4-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#r-s4" aria-expanded="false" aria-controls="r-s4">
+                    SESIÓN 4 – Estructura del proyecto y arquitectura de carpetas
+                  </button>
+                </h2>
+                <div id="r-s4" class="accordion-collapse collapse" aria-labelledby="r-s4-h"
+                  data-bs-parent="#accordionReactSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> organizar <code>src</code> en pages, components, router, services.</p>
+                    <ul>
+                      <li>pages vs components</li>
+                      <li>layout y rutas</li>
+                      <li>dónde va json-server (fuera de <code>src</code>)</li>
+                    </ul>
                   </div>
                 </div>
+              </div>
 
-                <!-- SESIÓN 5 -->
-                <div class="accordion-item">
-                  <h2 class="accordion-header" id="r-s5-h">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#r-s5" aria-expanded="false" aria-controls="r-s5">
-                      SESIÓN 5 – Componentes funcionales y props
-                    </button>
-                  </h2>
-                  <div id="r-s5" class="accordion-collapse collapse" aria-labelledby="r-s5-h" data-bs-parent="#accordionReactSesiones">
-                    <div class="accordion-body">
-                      <p><strong>Objetivo:</strong> crear componentes reutilizables.</p>
-                      <ul>
-                        <li>Componente simple</li>
-                        <li>Props y props por defecto</li>
-                        <li>Composición de componentes</li>
-                      </ul>
-                    </div>
+              <!-- SESIÓN 5 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="r-s5-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#r-s5" aria-expanded="false" aria-controls="r-s5">
+                    SESIÓN 5 – Componentes funcionales y props
+                  </button>
+                </h2>
+                <div id="r-s5" class="accordion-collapse collapse" aria-labelledby="r-s5-h"
+                  data-bs-parent="#accordionReactSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> crear componentes reutilizables.</p>
+                    <ul>
+                      <li>Componente simple</li>
+                      <li>Props y props por defecto</li>
+                      <li>Composición de componentes</li>
+                    </ul>
                   </div>
                 </div>
+              </div>
 
-                <!-- SESIÓN 6 -->
-                <div class="accordion-item">
-                  <h2 class="accordion-header" id="r-s6-h">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#r-s6" aria-expanded="false" aria-controls="r-s6">
-                      SESIÓN 6 – Formularios controlados
-                    </button>
-                  </h2>
-                  <div id="r-s6" class="accordion-collapse collapse" aria-labelledby="r-s6-h" data-bs-parent="#accordionReactSesiones">
-                    <div class="accordion-body">
-                      <p><strong>Objetivo:</strong> capturar datos desde inputs.</p>
-                      <ul>
-                        <li>useState en formularios</li>
-                        <li>handleChange genérico</li>
-                        <li>Submit y validación mínima</li>
-                      </ul>
-                    </div>
+              <!-- SESIÓN 6 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="r-s6-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#r-s6" aria-expanded="false" aria-controls="r-s6">
+                    SESIÓN 6 – Formularios controlados
+                  </button>
+                </h2>
+                <div id="r-s6" class="accordion-collapse collapse" aria-labelledby="r-s6-h"
+                  data-bs-parent="#accordionReactSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> capturar datos desde inputs.</p>
+                    <ul>
+                      <li>useState en formularios</li>
+                      <li>handleChange genérico</li>
+                      <li>Submit y validación mínima</li>
+                    </ul>
                   </div>
                 </div>
+              </div>
 
-                <!-- M2 -->
-                <div class="alert alert-secondary small mt-3">
-                  <strong>Momento 2 (Front):</strong> mock con json-server, creación de <code>services/</code>, consumo con
-                  <code>fetch</code>, mapeo y enrutamiento.
-                </div>
+              <!-- M2 -->
+              <div class="alert alert-secondary small mt-3">
+                <strong>Momento 2 (Front):</strong> mock con json-server, creación de <code>services/</code>, consumo
+                con
+                <code>fetch</code>, mapeo y enrutamiento.
+              </div>
 
-                <!-- SESIÓN 7 -->
-                <div class="accordion-item">
-                  <h2 class="accordion-header" id="r-s7-h">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#r-s7" aria-expanded="false" aria-controls="r-s7">
-                      SESIÓN 7 – Render dinámico (mapeo)
-                    </button>
-                  </h2>
-                  <div id="r-s7" class="accordion-collapse collapse" aria-labelledby="r-s7-h" data-bs-parent="#accordionReactSesiones">
-                    <div class="accordion-body">
-                      <p><strong>Objetivo:</strong> pintar listas desde JSON.</p>
-                      <ul>
-                        <li>map con key</li>
-                        <li>condicionales</li>
-                        <li>mensaje “sin datos”</li>
-                      </ul>
-                    </div>
+              <!-- SESIÓN 7 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="r-s7-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#r-s7" aria-expanded="false" aria-controls="r-s7">
+                    SESIÓN 7 – Render dinámico (mapeo)
+                  </button>
+                </h2>
+                <div id="r-s7" class="accordion-collapse collapse" aria-labelledby="r-s7-h"
+                  data-bs-parent="#accordionReactSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> pintar listas desde JSON.</p>
+                    <ul>
+                      <li>map con key</li>
+                      <li>condicionales</li>
+                      <li>mensaje “sin datos”</li>
+                    </ul>
                   </div>
                 </div>
+              </div>
 
-                <!-- SESIÓN 8 -->
-                <div class="accordion-item">
-                  <h2 class="accordion-header" id="r-s8-h">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#r-s8" aria-expanded="false" aria-controls="r-s8">
-                      SESIÓN 8 – Hooks base: useState
-                    </button>
-                  </h2>
-                  <div id="r-s8" class="accordion-collapse collapse" aria-labelledby="r-s8-h" data-bs-parent="#accordionReactSesiones">
-                    <div class="accordion-body">
-                      <p><strong>Objetivo:</strong> manejar estado local.</p>
-                      <ul>
-                        <li>estado inicial</li>
-                        <li>actualizaciones</li>
-                        <li>separación de estado</li>
-                      </ul>
-                    </div>
+              <!-- SESIÓN 8 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="r-s8-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#r-s8" aria-expanded="false" aria-controls="r-s8">
+                    SESIÓN 8 – Hooks base: useState
+                  </button>
+                </h2>
+                <div id="r-s8" class="accordion-collapse collapse" aria-labelledby="r-s8-h"
+                  data-bs-parent="#accordionReactSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> manejar estado local.</p>
+                    <ul>
+                      <li>estado inicial</li>
+                      <li>actualizaciones</li>
+                      <li>separación de estado</li>
+                    </ul>
                   </div>
                 </div>
+              </div>
 
-                <!-- SESIÓN 9 -->
-                <div class="accordion-item">
-                  <h2 class="accordion-header" id="r-s9-h">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#r-s9" aria-expanded="false" aria-controls="r-s9">
-                      SESIÓN 9 – Hooks base: useEffect
-                    </button>
-                  </h2>
-                  <div id="r-s9" class="accordion-collapse collapse" aria-labelledby="r-s9-h" data-bs-parent="#accordionReactSesiones">
-                    <div class="accordion-body">
-                      <p><strong>Objetivo:</strong> ejecutar efectos al montar.</p>
-                      <ul>
-                        <li>useEffect de montaje</li>
-                        <li>dependencias</li>
-                        <li>errores comunes</li>
-                      </ul>
-                    </div>
+              <!-- SESIÓN 9 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="r-s9-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#r-s9" aria-expanded="false" aria-controls="r-s9">
+                    SESIÓN 9 – Hooks base: useEffect
+                  </button>
+                </h2>
+                <div id="r-s9" class="accordion-collapse collapse" aria-labelledby="r-s9-h"
+                  data-bs-parent="#accordionReactSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> ejecutar efectos al montar.</p>
+                    <ul>
+                      <li>useEffect de montaje</li>
+                      <li>dependencias</li>
+                      <li>errores comunes</li>
+                    </ul>
                   </div>
                 </div>
+              </div>
 
-                <!-- SESIÓN 10 -->
-                <div class="accordion-item">
-                  <h2 class="accordion-header" id="r-s10-h">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#r-s10" aria-expanded="false" aria-controls="r-s10">
-                      SESIÓN 10 – React Router DOM (rutas públicas)
-                    </button>
-                  </h2>
-                  <div id="r-s10" class="accordion-collapse collapse" aria-labelledby="r-s10-h" data-bs-parent="#accordionReactSesiones">
-                    <div class="accordion-body">
-                      <p><strong>Objetivo:</strong> navegar entre páginas.</p>
-                      <ul>
-                        <li>BrowserRouter</li>
-                        <li>Routes y Route</li>
-                        <li>Link y Navigate</li>
-                      </ul>
-                    </div>
+              <!-- SESIÓN 10 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="r-s10-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#r-s10" aria-expanded="false" aria-controls="r-s10">
+                    SESIÓN 10 – React Router DOM (rutas públicas)
+                  </button>
+                </h2>
+                <div id="r-s10" class="accordion-collapse collapse" aria-labelledby="r-s10-h"
+                  data-bs-parent="#accordionReactSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> navegar entre páginas.</p>
+                    <ul>
+                      <li>BrowserRouter</li>
+                      <li>Routes y Route</li>
+                      <li>Link y Navigate</li>
+                    </ul>
                   </div>
                 </div>
+              </div>
 
-                <!-- SESIÓN 11 -->
-                <div class="accordion-item">
-                  <h2 class="accordion-header" id="r-s11-h">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#r-s11" aria-expanded="false" aria-controls="r-s11">
-                      SESIÓN 11 – Layout y rutas privadas
-                    </button>
-                  </h2>
-                  <div id="r-s11" class="accordion-collapse collapse" aria-labelledby="r-s11-h" data-bs-parent="#accordionReactSesiones">
-                    <div class="accordion-body">
-                      <p><strong>Objetivo:</strong> proteger páginas y compartir header.</p>
-                      <ul>
-                        <li>AppLayout</li>
-                        <li>ProtectedRoute</li>
-                        <li>localStorage</li>
-                      </ul>
-                    </div>
+              <!-- SESIÓN 11 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="r-s11-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#r-s11" aria-expanded="false" aria-controls="r-s11">
+                    SESIÓN 11 – Layout y rutas privadas
+                  </button>
+                </h2>
+                <div id="r-s11" class="accordion-collapse collapse" aria-labelledby="r-s11-h"
+                  data-bs-parent="#accordionReactSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> proteger páginas y compartir header.</p>
+                    <ul>
+                      <li>AppLayout</li>
+                      <li>ProtectedRoute</li>
+                      <li>localStorage</li>
+                    </ul>
                   </div>
                 </div>
+              </div>
 
-                <!-- SESIÓN 12 -->
-                <div class="accordion-item">
-                  <h2 class="accordion-header" id="r-s12-h">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#r-s12" aria-expanded="false" aria-controls="r-s12">
-                      SESIÓN 12 – json-server
-                    </button>
-                  </h2>
-                  <div id="r-s12" class="accordion-collapse collapse" aria-labelledby="r-s12-h" data-bs-parent="#accordionReactSesiones">
-                    <div class="accordion-body">
-                      <p><strong>Objetivo:</strong> mock de API local.</p>
-                      <ul>
-                        <li>crear <code>db.json</code></li>
-                        <li>GET</li>
-                        <li>probar</li>
-                      </ul>
-                    </div>
+              <!-- SESIÓN 12 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="r-s12-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#r-s12" aria-expanded="false" aria-controls="r-s12">
+                    SESIÓN 12 – json-server
+                  </button>
+                </h2>
+                <div id="r-s12" class="accordion-collapse collapse" aria-labelledby="r-s12-h"
+                  data-bs-parent="#accordionReactSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> mock de API local.</p>
+                    <ul>
+                      <li>crear <code>db.json</code></li>
+                      <li>GET</li>
+                      <li>probar</li>
+                    </ul>
                   </div>
                 </div>
+              </div>
 
-                <!-- M3 -->
-                <div class="alert alert-secondary small mt-3">
-                  <strong>Momento 3 (Front):</strong> reemplazo de json-server por API real de Spring, pruebas e integración final.
-                </div>
+              <!-- M3 -->
+              <div class="alert alert-secondary small mt-3">
+                <strong>Momento 3 (Front):</strong> reemplazo de json-server por API real de Spring, pruebas e
+                integración final.
+              </div>
 
-                <!-- SESIONES 13–15 -->
-                <div class="accordion-item">
-                  <h2 class="accordion-header" id="r-s13-h">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#r-s13" aria-expanded="false" aria-controls="r-s13">
-                      SESIONES 13–15 – Consumo de API desde componentes
-                    </button>
-                  </h2>
-                  <div id="r-s13" class="accordion-collapse collapse" aria-labelledby="r-s13-h" data-bs-parent="#accordionReactSesiones">
-                    <div class="accordion-body">
-                      <p><strong>Objetivo:</strong> escribir código asíncrono legible.</p>
-                      <ul>
-                        <li>fetch</li>
-                        <li>loading / error</li>
-                        <li>render de data</li>
-                      </ul>
-                    </div>
+              <!-- SESIONES 13–15 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="r-s13-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#r-s13" aria-expanded="false" aria-controls="r-s13">
+                    SESIONES 13–15 – Consumo de API desde componentes
+                  </button>
+                </h2>
+                <div id="r-s13" class="accordion-collapse collapse" aria-labelledby="r-s13-h"
+                  data-bs-parent="#accordionReactSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> escribir código asíncrono legible.</p>
+                    <ul>
+                      <li>fetch</li>
+                      <li>loading / error</li>
+                      <li>render de data</li>
+                    </ul>
                   </div>
                 </div>
+              </div>
 
-                <!-- SESIONES 16–17 -->
-                <div class="accordion-item mb-2">
-                  <h2 class="accordion-header" id="r-s16-h">
-                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#r-s16" aria-expanded="false" aria-controls="r-s16">
-                      SESIONES 16–17 – Conectar al backend real (Spring Boot)
-                    </button>
-                  </h2>
-                  <div id="r-s16" class="accordion-collapse collapse" aria-labelledby="r-s16-h" data-bs-parent="#accordionReactSesiones">
-                    <div class="accordion-body">
-                      <p><strong>Objetivo:</strong> reemplazar el mock por el API real.</p>
-                      <ul>
-                        <li>cambiar BASE_URL</li>
-                        <li>adaptar servicios</li>
-                        <li>manejar respuestas 200/400/401</li>
-                      </ul>
-                    </div>
+              <!-- SESIONES 16–17 -->
+              <div class="accordion-item mb-2">
+                <h2 class="accordion-header" id="r-s16-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#r-s16" aria-expanded="false" aria-controls="r-s16">
+                    SESIONES 16–17 – Conectar al backend real (Spring Boot)
+                  </button>
+                </h2>
+                <div id="r-s16" class="accordion-collapse collapse" aria-labelledby="r-s16-h"
+                  data-bs-parent="#accordionReactSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> reemplazar el mock por el API real.</p>
+                    <ul>
+                      <li>cambiar BASE_URL</li>
+                      <li>adaptar servicios</li>
+                      <li>manejar respuestas 200/400/401</li>
+                    </ul>
                   </div>
                 </div>
-
               </div>
             </div>
+            <!-- /accordionReactSesiones -->
           </div>
         </div>
+      </div>
 
-        <!-- Curso Spring -->
-<div class="accordion-item mt-3">
-  <h2 class="accordion-header" id="headingSpring">
-    <button
-      class="accordion-button collapsed"
-      type="button"
-      data-bs-toggle="collapse"
-      data-bs-target="#cursoSpring"
-      aria-expanded="false"
-      aria-controls="cursoSpring"
-    >
-      Curso 2 – API REST con Spring Boot
-    </button>
-  </h2>
-  <div
-    id="cursoSpring"
-    class="accordion-collapse collapse"
-    aria-labelledby="headingSpring"
-    data-bs-parent="#accordionCursos"
-  >
-    <div class="accordion-body">
-      <div class="accordion" id="accordionSpringSesiones">
-        <!-- Momento 1 -->
-        <div class="alert alert-secondary small">
-          <strong>Momento 1 (Back):</strong> entidades, conexión a BD, y repositorios.
-        </div>
+      <!-- Curso Spring -->
+      <div class="accordion-item mt-3">
+        <h2 class="accordion-header" id="headingSpring">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#cursoSpring" aria-expanded="false" aria-controls="cursoSpring">
+            Curso 2 – API REST con Spring Boot
+          </button>
+        </h2>
+        <div id="cursoSpring" class="accordion-collapse collapse" aria-labelledby="headingSpring"
+          data-bs-parent="#accordionCursos">
+          <div class="accordion-body">
+            <div class="accordion" id="accordionSpringSesiones">
+              <!-- Momento 1 -->
+              <div class="alert alert-secondary small">
+                <strong>Momento 1 (Back):</strong> entidades, conexión a BD, y repositorios.
+              </div>
 
-        <!-- SESIÓN 1 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s1-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s1"
-              aria-expanded="false"
-              aria-controls="sb-s1"
-            >
-              SESIÓN 1 – ¿Qué es una API REST?
-            </button>
-          </h2>
-          <div
-            id="sb-s1"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s1-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> comprender el modelo cliente–servidor y recursos.</p>
-              <ul>
-                <li>REST vs SOAP vs OTROS</li>
-                <li>Recursos, rutas y verbos</li>
-                <li>Status HTTP (1xx, 2xx, 3xx, 4xx, 5xx)</li>
-              </ul>
+              <!-- SESIÓN 1 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s1-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s1" aria-expanded="false" aria-controls="sb-s1">
+                    SESIÓN 1 – ¿Qué es una API REST?
+                  </button>
+                </h2>
+                <div id="sb-s1" class="accordion-collapse collapse" aria-labelledby="sb-s1-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> comprender el modelo cliente–servidor y recursos.</p>
+                    <ul>
+                      <li>REST vs SOAP vs OTROS</li>
+                      <li>Recursos, rutas y verbos</li>
+                      <li>Status HTTP (1xx, 2xx, 3xx, 4xx, 5xx)</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 2 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s2-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s2" aria-expanded="false" aria-controls="sb-s2">
+                    SESIÓN 2 – Peticiones y respuestas HTTP
+                  </button>
+                </h2>
+                <div id="sb-s2" class="accordion-collapse collapse" aria-labelledby="sb-s2-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> leer y construir requests/JSON coherentes.</p>
+                    <ul>
+                      <li>Headers, body, params</li>
+                      <li>JSON bien formado</li>
+                      <li>Probando con Postman / Thunder (API DE EJEMPLO EXTERNA)</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 3 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s3-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s3" aria-expanded="false" aria-controls="sb-s3">
+                    SESIÓN 3 – Crear proyecto Spring Boot
+                  </button>
+                </h2>
+                <div id="sb-s3" class="accordion-collapse collapse" aria-labelledby="sb-s3-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> levantar API base.</p>
+                    <ul>
+                      <li>start.spring.io</li>
+                      <li>Estructura del proyecto</li>
+                      <li>Dependencias generales</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 4 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s4-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s4" aria-expanded="false" aria-controls="sb-s4">
+                    SESIÓN 4 – Modelo de dominio (Entidades del proyecto integrador)
+                  </button>
+                </h2>
+                <div id="sb-s4" class="accordion-collapse collapse" aria-labelledby="sb-s4-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> mapear entidades con JPA.</p>
+                    <ul>
+                      <li>@Entity, @Table</li>
+                      <li>@Id, @GeneratedValue</li>
+                      <li>Relaciones 1:1</li>
+                      <li>Relaciones 1:N</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 5 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s5-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s5" aria-expanded="false" aria-controls="sb-s5">
+                    SESIÓN 5 – Repositorios con JpaRepository
+                  </button>
+                </h2>
+                <div id="sb-s5" class="accordion-collapse collapse" aria-labelledby="sb-s5-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> exponer CRUD desde la capa de datos.</p>
+                    <ul>
+                      <li>Interfaces que extienden JpaRepository</li>
+                      <li>Métodos derivados (findBy…)</li>
+                      <li>Consultas personalizadas</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 6 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s6-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s6" aria-expanded="false" aria-controls="sb-s6">
+                    SESIÓN 6 – Servicios (@Service) y lógica de negocio
+                  </button>
+                </h2>
+                <div id="sb-s6" class="accordion-collapse collapse" aria-labelledby="sb-s6-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> separar controlador de reglas.</p>
+                    <ul>
+                      <li>Inyección con @Autowired</li>
+                      <li>Validaciones simples</li>
+                      <li>Cuándo lanzar excepciones</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 7 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s7-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s7" aria-expanded="false" aria-controls="sb-s7">
+                    SESIÓN 7 – Controladores REST
+                  </button>
+                </h2>
+                <div id="sb-s7" class="accordion-collapse collapse" aria-labelledby="sb-s7-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> exponer endpoints limpios.</p>
+                    <ul>
+                      <li>@RestController y @RequestMapping</li>
+                      <li>@GetMapping, @PostMapping, etc.</li>
+                      <li>@PathVariable y @RequestBody</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 8 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s8-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s8" aria-expanded="false" aria-controls="sb-s8">
+                    SESIÓN 8 – DTOs
+                  </button>
+                </h2>
+                <div id="sb-s8" class="accordion-collapse collapse" aria-labelledby="sb-s8-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> no exponer entidades directamente.</p>
+                    <ul>
+                      <li>Por qué DTO</li>
+                      <li>DTO de Usuario y Curso</li>
+                      <li>Convertir a mano</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Momento 2 -->
+              <div class="alert alert-secondary small mt-3">
+                <strong>Momento 2 (Back):</strong> DTOs, MapStruct, servicios y controladores listos para consumo.
+              </div>
+
+              <!-- SESIÓN 9 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s9-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s9" aria-expanded="false" aria-controls="sb-s9">
+                    SESIÓN 9 – MapStruct
+                  </button>
+                </h2>
+                <div id="sb-s9" class="accordion-collapse collapse" aria-labelledby="sb-s9-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> automatizar mapeos.</p>
+                    <ul>
+                      <li>Dependencia en pom</li>
+                      <li>@Mapper, <code>uses = …</code></li>
+                      <li>Mapear listas</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 10 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s10-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s10" aria-expanded="false" aria-controls="sb-s10">
+                    SESIÓN 10 – Validaciones y errores
+                  </button>
+                </h2>
+                <div id="sb-s10" class="accordion-collapse collapse" aria-labelledby="sb-s10-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> retornar mensajes claros al front.</p>
+                    <ul>
+                      <li>ResponseStatusException</li>
+                      <li>Códigos 400, 404, 409</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 11 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s11-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s11" aria-expanded="false" aria-controls="sb-s11">
+                    SESIÓN 11 – H2 y consola
+                  </button>
+                </h2>
+                <div id="sb-s11" class="accordion-collapse collapse" aria-labelledby="sb-s11-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> persistir y ver datos.</p>
+                    <ul>
+                      <li>Configuración en <code>application.properties</code></li>
+                      <li>/h2-console</li>
+                      <li><code>spring.jpa.hibernate.ddl-auto</code></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 12 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s12-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s12" aria-expanded="false" aria-controls="sb-s12">
+                    SESIÓN 12 – CORS
+                  </button>
+                </h2>
+                <div id="sb-s12" class="accordion-collapse collapse" aria-labelledby="sb-s12-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> permitir que React llame al back.</p>
+                    <ul>
+                      <li>Problema de origen cruzado</li>
+                      <li>@CrossOrigin en controlador</li>
+                      <li>WebMvcConfigurer global</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 13-15 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s15-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s15" aria-expanded="false" aria-controls="sb-s15">
+                    SESIÓN 13,14 y 15 – Crear, consultar, actualizar y borrar (CRUD completo)
+                  </button>
+                </h2>
+                <div id="sb-s15" class="accordion-collapse collapse" aria-labelledby="sb-s15-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> completar ciclo de vida del API.</p>
+                    <ul>
+                      <li>Pruebas en cliente REST</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Momento 3 -->
+              <div class="alert alert-secondary small mt-3 mb-2">
+                <strong>Momento 3 (Back):</strong> pruebas locales, documentación y entrega al front para integración
+                real.
+              </div>
+
+              <!-- SESIÓN 16 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s16-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s16" aria-expanded="false" aria-controls="sb-s16">
+                    SESIÓN 16 – Integración con el front React
+                  </button>
+                </h2>
+                <div id="sb-s16" class="accordion-collapse collapse" aria-labelledby="sb-s16-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> consumir el Spring real desde el front.</p>
+                    <ul>
+                      <li>Cambiar BASE_URL en services (React)</li>
+                      <li>Probar login real</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 17-18 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="sb-s17-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#sb-s17" aria-expanded="false" aria-controls="sb-s17">
+                    SESIÓN 17-18 – Buenas prácticas y refactor
+                  </button>
+                </h2>
+                <div id="sb-s17" class="accordion-collapse collapse" aria-labelledby="sb-s17-h"
+                  data-bs-parent="#accordionSpringSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> dejar el API mantenible.</p>
+                    <ul>
+                      <li>Nombres de endpoints</li>
+                      <li>DTO de creación vs DTO de respuesta</li>
+                      <li>Agrupar controladores por recurso</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
             </div>
+            <!-- /accordionSpringSesiones -->
           </div>
         </div>
+      </div>
 
-        <!-- SESIÓN 2 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s2-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s2"
-              aria-expanded="false"
-              aria-controls="sb-s2"
-            >
-              SESIÓN 2 – Peticiones y respuestas HTTP
-            </button>
-          </h2>
-          <div
-            id="sb-s2"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s2-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> leer y construir requests/JSON coherentes.</p>
-              <ul>
-                <li>Headers, body, params</li>
-                <li>JSON bien formado</li>
-                <li>Probando con Postman / Thunder (API DE EJEMPLO EXTRENA)/li>
-              </ul>
+      <!-- Curso Nuevas Tecnologías -->
+      <div class="accordion-item mt-3">
+        <h2 class="accordion-header" id="headingNuevas">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+            data-bs-target="#cursoNuevas" aria-expanded="false" aria-controls="cursoNuevas">
+            Curso 3 – Nuevas Tecnologías (Python, Git, Pandas y APIs)
+          </button>
+        </h2>
+        <div id="cursoNuevas" class="accordion-collapse collapse" aria-labelledby="headingNuevas"
+          data-bs-parent="#accordionCursos">
+          <div class="accordion-body">
+            <div class="accordion" id="accordionNuevasSesiones">
+              <!-- Momento 1 -->
+              <div class="alert alert-secondary small">
+                <strong>Momento 1 (Nuevas Tecnologías):</strong> pacto pedagógico, fundamentos de Python,
+                control de versiones con Git y entornos virtuales.
+              </div>
+
+              <!-- SESIÓN 1 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="nt-s1-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#nt-s1" aria-expanded="false" aria-controls="nt-s1">
+                    SESIÓN 1 – Pacto Pedagógico y Proyecto Integrador
+                  </button>
+                </h2>
+                <div id="nt-s1" class="accordion-collapse collapse" aria-labelledby="nt-s1-h"
+                  data-bs-parent="#accordionNuevasSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> acordar reglas de juego y retos del PI.</p>
+                    <ul>
+                      <li>Pacto Pedagógico</li>
+                      <li>Presentación del curso y rol de Nuevas Tecnologías</li>
+                      <li>Identificación de los retos para el Proyecto Integrador</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 2 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="nt-s2-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#nt-s2" aria-expanded="false" aria-controls="nt-s2">
+                    SESIÓN 2 – Fundamentos de Python I: datos de entrada
+                  </button>
+                </h2>
+                <div id="nt-s2" class="accordion-collapse collapse" aria-labelledby="nt-s2-h"
+                  data-bs-parent="#accordionNuevasSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> manejar estructuras básicas de datos.</p>
+                    <ul>
+                      <li>Variables y tipos básicos</li>
+                      <li>Listas y diccionarios</li>
+                      <li>Resolución de problemas comunes con estas estructuras</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 3 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="nt-s3-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#nt-s3" aria-expanded="false" aria-controls="nt-s3">
+                    SESIÓN 3 – Fundamentos de Python II: condicionales y ciclos
+                  </button>
+                </h2>
+                <div id="nt-s3" class="accordion-collapse collapse" aria-labelledby="nt-s3-h"
+                  data-bs-parent="#accordionNuevasSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> controlar el flujo del programa.</p>
+                    <ul>
+                      <li>Estructuras condicionales (if, elif, else)</li>
+                      <li>Ciclos (for, while)</li>
+                      <li>Resolución de problemas comunes de lógica</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 4 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="nt-s4-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#nt-s4" aria-expanded="false" aria-controls="nt-s4">
+                    SESIÓN 4 – Git I: conceptos y configuración inicial
+                  </button>
+                </h2>
+                <div id="nt-s4" class="accordion-collapse collapse" aria-labelledby="nt-s4-h"
+                  data-bs-parent="#accordionNuevasSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> entender la base del control de versiones.</p>
+                    <ul>
+                      <li>Introducción a Git: conceptos básicos y terminología</li>
+                      <li>Beneficios del control de versiones en proyectos de datos</li>
+                      <li>Configuración de usuario y repositorio inicial</li>
+                      <li>Flujo de trabajo básico de Git</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 5 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="nt-s5-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#nt-s5" aria-expanded="false" aria-controls="nt-s5">
+                    SESIÓN 5 – Git II: repositorios, cambios y commits
+                  </button>
+                </h2>
+                <div id="nt-s5" class="accordion-collapse collapse" aria-labelledby="nt-s5-h"
+                  data-bs-parent="#accordionNuevasSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> gestionar el historial del proyecto.</p>
+                    <ul>
+                      <li>Creación y clonación de repositorios Git</li>
+                      <li>Manejo de archivos: añadir, modificar y eliminar</li>
+                      <li>Confirmar cambios (commits) con mensajes claros</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 6 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="nt-s6-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#nt-s6" aria-expanded="false" aria-controls="nt-s6">
+                    SESIÓN 6 – Git III: ramas y resolución de conflictos
+                  </button>
+                </h2>
+                <div id="nt-s6" class="accordion-collapse collapse" aria-labelledby="nt-s6-h"
+                  data-bs-parent="#accordionNuevasSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> trabajar en paralelo de forma segura.</p>
+                    <ul>
+                      <li>Creación y fusión de ramas</li>
+                      <li>Conflictos comunes y cómo resolverlos</li>
+                      <li>Buenas prácticas de branching para proyectos de clase</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 7 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="nt-s7-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#nt-s7" aria-expanded="false" aria-controls="nt-s7">
+                    SESIÓN 7 – Entornos virtuales en Python
+                  </button>
+                </h2>
+                <div id="nt-s7" class="accordion-collapse collapse" aria-labelledby="nt-s7-h"
+                  data-bs-parent="#accordionNuevasSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> aislar dependencias por proyecto.</p>
+                    <ul>
+                      <li>Creación y gestión de ambientes virtuales en Python</li>
+                      <li>Uso de <code>venv</code> y conda para ambientes virtuales</li>
+                      <li>Instalación de dependencias dentro del entorno</li>
+                      <li>Archivos y configuraciones específicas del proyecto</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Recolección evidencia Momento 1 -->
+              <div class="alert alert-secondary small mt-3">
+                <strong>Recolección de evidencia del PRIMER MOMENTO:</strong> primer seguimiento al
+                Proyecto Integrador (scripts de Python básicos, repositorio Git y entorno virtual funcional).
+              </div>
+
+              <!-- Momento 2 -->
+              <div class="alert alert-secondary small mt-3">
+                <strong>Momento 2 (Nuevas Tecnologías):</strong> análisis exploratorio y manipulación de
+                datos con Pandas.
+              </div>
+
+              <!-- SESIÓN 8-9 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="nt-s8-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#nt-s8" aria-expanded="false" aria-controls="nt-s8">
+                    SESIONES 8–9 – Fundamentos de Pandas I: limpieza y tipos de datos
+                  </button>
+                </h2>
+                <div id="nt-s8" class="accordion-collapse collapse" aria-labelledby="nt-s8-h"
+                  data-bs-parent="#accordionNuevasSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> dejar los datos en estado “analizable”.</p>
+                    <ul>
+                      <li>Instalación de Pandas</li>
+                      <li>Detección de valores faltantes: <code>isna()</code>, <code>notna()</code></li>
+                      <li>Manejo de valores faltantes: <code>dropna()</code>, <code>fillna()</code></li>
+                      <li>Detección y corrección de tipos de datos: <code>astype()</code></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIÓN 10 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="nt-s10-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#nt-s10" aria-expanded="false" aria-controls="nt-s10">
+                    SESIÓN 10 – Fundamentos de Pandas II: duplicados y estadísticas básicas
+                  </button>
+                </h2>
+                <div id="nt-s10" class="accordion-collapse collapse" aria-labelledby="nt-s10-h"
+                  data-bs-parent="#accordionNuevasSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> depurar y describir el dataset.</p>
+                    <ul>
+                      <li>Manejo básico de duplicados: <code>duplicated()</code>, <code>drop_duplicates()</code></li>
+                      <li>Estadísticas descriptivas con <code>describe()</code></li>
+                      <li>Conteos con <code>value_counts()</code> para variables categóricas</li>
+                      <li>
+                        Introducción a visualización rápida: <code>plot()</code> sobre DataFrames/Series (mención)
+                      </li>
+                      <li>Identificación de patrones simples: máximos, mínimos, distribuciones básicas</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIONES 11–12 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="nt-s11-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#nt-s11" aria-expanded="false" aria-controls="nt-s11">
+                    SESIONES 11–12 – Pandas: manipulación básica de datos
+                  </button>
+                </h2>
+                <div id="nt-s11" class="accordion-collapse collapse" aria-labelledby="nt-s11-h"
+                  data-bs-parent="#accordionNuevasSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> preparar tablas para análisis y reportes.</p>
+                    <ul>
+                      <li>Selección de columnas y filas: <code>[]</code>, <code>.loc[]</code>, <code>.iloc[]</code></li>
+                      <li>Filtrado por condiciones lógicas (&gt;, &lt;, ==, <code>&amp;</code>, <code>|</code>)</li>
+                      <li>Filtrado combinado (múltiples condiciones)</li>
+                      <li>Ordenar datos con <code>sort_values()</code> y <code>sort_index()</code></li>
+                      <li>Reiniciar y configurar índices: <code>reset_index()</code>, <code>set_index()</code></li>
+                      <li>Agrupar con <code>groupby()</code></li>
+                      <li>
+                        Funciones de agregación: <code>sum()</code>, <code>mean()</code>, <code>count()</code>,
+                        <code>max()</code>, <code>min()</code>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Recolección evidencia Momento 2 -->
+              <div class="alert alert-secondary small mt-3">
+                <strong>Recolección de evidencia del SEGUNDO MOMENTO:</strong> segundo seguimiento al
+                Proyecto Integrador (notebook con limpieza, agregaciones y exploración básica del dataset).
+              </div>
+
+              <!-- Momento 3 -->
+              <div class="alert alert-secondary small mt-3">
+                <strong>Momento 3 (Nuevas Tecnologías):</strong> visualización, reportes y consumo de APIs
+                conectados al proyecto integrador.
+              </div>
+
+              <!-- SESIONES 13–14 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="nt-s13-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#nt-s13" aria-expanded="false" aria-controls="nt-s13">
+                    SESIONES 13–14 – Visualización con Matplotlib y Seaborn
+                  </button>
+                </h2>
+                <div id="nt-s13" class="accordion-collapse collapse" aria-labelledby="nt-s13-h"
+                  data-bs-parent="#accordionNuevasSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> comunicar hallazgos de manera visual.</p>
+                    <ul>
+                      <li>¿Por qué visualizar datos? Patrones, outliers, tendencias</li>
+                      <li>Tipos de gráficos según el tipo de variable</li>
+                      <li>Buenas prácticas para elegir el gráfico correcto</li>
+                      <li>Gráficos simples con <code>pyplot</code> (líneas, barras, dispersión)</li>
+                      <li>Personalización esencial: títulos, ejes, leyendas</li>
+                      <li>Ajustes estéticos básicos (tamaños, rotación de etiquetas, ticks)</li>
+                      <li>Integración con Pandas para visualización directa</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIONES 15–16 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="nt-s15-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#nt-s15" aria-expanded="false" aria-controls="nt-s15">
+                    SESIONES 15–16 – Automatización de reportes y consumo de APIs
+                  </button>
+                </h2>
+                <div id="nt-s15" class="accordion-collapse collapse" aria-labelledby="nt-s15-h"
+                  data-bs-parent="#accordionNuevasSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> cerrar el ciclo: datos → análisis → reporte.</p>
+                    <ul>
+                      <li>Generación de reportes en HTML con Python y Pandas</li>
+                      <li>Generación de reportes en PDF (concepto y flujo general)</li>
+                      <li>Exploración de herramientas online para reportes y dashboards</li>
+                      <li>
+                        Consumo de APIs con <code>requests</code> y conversión de respuestas JSON a
+                        DataFrames
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SESIONES 17–18 -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="nt-s17-h">
+                  <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#nt-s17" aria-expanded="false" aria-controls="nt-s17">
+                    SESIONES 17–18 – Integración, evidencia final y sustentación
+                  </button>
+                </h2>
+                <div id="nt-s17" class="accordion-collapse collapse" aria-labelledby="nt-s17-h"
+                  data-bs-parent="#accordionNuevasSesiones">
+                  <div class="accordion-body">
+                    <p><strong>Objetivo:</strong> dejar trazabilidad y presentar resultados.</p>
+                    <ul>
+                      <li>Integración con Backend2 y Frontend2 (uso del API real)</li>
+                      <li>Recolección de evidencia del TERCER MOMENTO</li>
+                      <li>Sustentación de Proyectos Integradores</li>
+                      <li>Digitación de evidencias del tercer momento</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
             </div>
+            <!-- /accordionNuevasSesiones -->
           </div>
         </div>
-
-        <!-- SESIÓN 3 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s3-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s3"
-              aria-expanded="false"
-              aria-controls="sb-s3"
-            >
-              SESIÓN 3 – Crear proyecto Spring Boot
-            </button>
-          </h2>
-          <div
-            id="sb-s3"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s3-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> levantar API base.</p>
-              <ul>
-                <li>start.spring.io</li>
-                <li>Estructura del proyecto</li>
-                <li>Dependencias generales</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- SESIÓN 4 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s4-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s4"
-              aria-expanded="false"
-              aria-controls="sb-s4"
-            >
-              SESIÓN 4 – Modelo de dominio (Entidades del proyecto integrador)
-            </button>
-          </h2>
-          <div
-            id="sb-s4"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s4-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> mapear entidades con JPA.</p>
-              <ul>
-                <li>@Entity, @Table</li>
-                <li>@Id, @GeneratedValue</li>
-                <li>Relaciones 1:1 </li>
-                <li>Relaciones 1:N </li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- SESIÓN 5 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s5-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s5"
-              aria-expanded="false"
-              aria-controls="sb-s5"
-            >
-              SESIÓN 5 – Repositorios con JpaRepository
-            </button>
-          </h2>
-          <div
-            id="sb-s5"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s5-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> exponer CRUD desde la capa de datos.</p>
-              <ul>
-                <li>Interfaces que extienden JpaRepository</li>
-                <li>Métodos derivados (findBy…)</li>
-                <li>Consultas personalizadas</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- SESIÓN 6 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s6-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s6"
-              aria-expanded="false"
-              aria-controls="sb-s6"
-            >
-              SESIÓN 6 – Servicios (@Service) y lógica de negocio
-            </button>
-          </h2>
-          <div
-            id="sb-s6"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s6-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> separar controlador de reglas.</p>
-              <ul>
-                <li>Inyección con @Autowired</li>
-                <li>Validaciones simples</li>
-                <li>Cuándo lanzar excepciones</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- SESIÓN 7 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s7-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s7"
-              aria-expanded="false"
-              aria-controls="sb-s7"
-            >
-              SESIÓN 7 – Controladores REST
-            </button>
-          </h2>
-          <div
-            id="sb-s7"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s7-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> exponer endpoints limpios.</p>
-              <ul>
-                <li>@RestController y @RequestMapping</li>
-                <li>@GetMapping, @PostMapping, etc.</li>
-                <li>@PathVariable y @RequestBody</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- SESIÓN 8 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s8-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s8"
-              aria-expanded="false"
-              aria-controls="sb-s8"
-            >
-              SESIÓN 8 – DTOs
-            </button>
-          </h2>
-          <div
-            id="sb-s8"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s8-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> no exponer entidades directamente.</p>
-              <ul>
-                <li>Por qué DTO</li>
-                <li>DTO de Usuario y Curso</li>
-                <li>Convertir a mano</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Momento 2 -->
-        <div class="alert alert-secondary small mt-3">
-          <strong>Momento 2 (Back):</strong> DTOs, MapStruct, servicios y controladores listos para consumo.
-        </div>
-
-        <!-- SESIÓN 9 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s9-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s9"
-              aria-expanded="false"
-              aria-controls="sb-s9"
-            >
-              SESIÓN 9 – MapStruct
-            </button>
-          </h2>
-          <div
-            id="sb-s9"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s9-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> automatizar mapeos.</p>
-              <ul>
-                <li>Dependencia en pom</li>
-                <li>@Mapper, <code>uses = …</code></li>
-                <li>Mapear listas</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- SESIÓN 10 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s10-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s10"
-              aria-expanded="false"
-              aria-controls="sb-s10"
-            >
-              SESIÓN 10 – Validaciones y errores
-            </button>
-          </h2>
-          <div
-            id="sb-s10"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s10-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> retornar mensajes claros al front.</p>
-              <ul>
-                <li>ResponseStatusException</li>
-                <li>Códigos 400, 404, 409</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- SESIÓN 11 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s11-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s11"
-              aria-expanded="false"
-              aria-controls="sb-s11"
-            >
-              SESIÓN 11 – H2 y consola
-            </button>
-          </h2>
-          <div
-            id="sb-s11"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s11-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> persistir y ver datos.</p>
-              <ul>
-                <li>Configuración en <code>application.properties</code></li>
-                <li>/h2-console</li>
-                <li><code>spring.jpa.hibernate.ddl-auto</code></li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- SESIÓN 12 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s12-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s12"
-              aria-expanded="false"
-              aria-controls="sb-s12"
-            >
-              SESIÓN 12 – CORS
-            </button>
-          </h2>
-          <div
-            id="sb-s12"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s12-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> permitir que React llame al back.</p>
-              <ul>
-                <li>Problema de origen cruzado</li>
-                <li>@CrossOrigin en controlador</li>
-                <li>WebMvcConfigurer global</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        
-
-       
-
-        <!-- SESIÓN 13 14 y 15 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s15-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s15"
-              aria-expanded="false"
-              aria-controls="sb-s15"
-            >
-              SESIÓN 13,14 y 15 – Crear, consultar, actualizar y borrar (CRUD completo)
-            </button>
-          </h2>
-          <div
-            id="sb-s15"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s15-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> completar ciclo de vida del API.</p>
-              <ul>
-                <li>Pruebas en cliente REST</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- Momento 3 -->
-        <div class="alert alert-secondary small mt-3 mb-2">
-          <strong>Momento 3 (Back):</strong> pruebas locales, documentación y entrega al front para integración real.
-        </div>
-
-        <!-- SESIÓN 16 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s16-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s16"
-              aria-expanded="false"
-              aria-controls="sb-s16"
-            >
-              SESIÓN 16 – Integración con el front React
-            </button>
-          </h2>
-          <div
-            id="sb-s16"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s16-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> consumir el Spring real desde el front.</p>
-              <ul>
-                <li>Cambiar BASE_URL en services (React)</li>
-                <li>Probar login real</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-        <!-- SESIÓN 17 -->
-        <div class="accordion-item">
-          <h2 class="accordion-header" id="sb-s17-h">
-            <button
-              class="accordion-button collapsed"
-              type="button"
-              data-bs-toggle="collapse"
-              data-bs-target="#sb-s17"
-              aria-expanded="false"
-              aria-controls="sb-s17"
-            >
-              SESIÓN 17-18 – Buenas prácticas y refactor
-            </button>
-          </h2>
-          <div
-            id="sb-s17"
-            class="accordion-collapse collapse"
-            aria-labelledby="sb-s17-h"
-            data-bs-parent="#accordionSpringSesiones"
-          >
-            <div class="accordion-body">
-              <p><strong>Objetivo:</strong> dejar el API mantenible.</p>
-              <ul>
-                <li>Nombres de endpoints</li>
-                <li>DTO de creación vs DTO de respuesta</li>
-                <li>Agrupar controladores por recurso</li>
-              </ul>
-            </div>
-          </div>
-        </div>
-
-
-      </div><!-- /accordionSpringSesiones -->
+      </div>
     </div>
+    <!-- /accordionCursos -->
+
+    <div class="container">
+      <section class="mt-4">
+        <h2 class="mb-3">Proyecto integrador</h2>
+
+
+        <section>
+          <h5><strong>Política de uso de marca y seguridad de la información</strong></h5>
+          <p>
+            En los proyectos académicos desarrollados queda expresamente prohibido:
+          </p>
+          <ul>
+            <li>
+              Utilizar logotipos, isotipos, eslóganes, dominios oficiales o cualquier elemento de
+              imagen corporativa de la institución <strong>sin autorización previa y por escrito</strong>.
+            </li>
+            <li>
+              Publicar aplicaciones, páginas o prototipos que puedan
+              <strong>simular ser canales oficiales</strong> de la institución
+              (portales de pagos, matrículas, intranet, etc.).
+            </li>
+            <li>
+              Exponer en repositorios (GitHub, GitLab u otros) información sensible como:
+              <ul>
+                <li>Archivos <code>.env</code> o configuraciones con credenciales reales.</li>
+                <li>Usuarios y contraseñas, tokens de API, claves de acceso o datos de conexión a bases de datos reales.
+                </li>
+                <li>Información personal de estudiantes, docentes o terceros.</li>
+              </ul>
+            </li>
+          </ul>
+
+          <p>Todo código que se publique en repositorios deberá:</p>
+          <ul>
+            <li>Usar <strong>datos ficticios o anonimizados</strong> para pruebas.</li>
+            <li>
+              Incluir los archivos sensibles en <code>.gitignore</code> y mantener las credenciales fuera del control de
+              versiones.
+            </li>
+            <li>
+              Indicar de forma clara, cuando aplique, que se trata de un
+              <strong>proyecto académico de prueba</strong> y no de un servicio oficial.
+            </li>
+          </ul>
+
+          <p>
+            El incumplimiento de estas directrices puede implicar el retiro del proyecto,
+            reporte al área correspondiente y las acciones disciplinarias definidas por el reglamento institucional.
+          </p>
+        </section>
+
+
+
+        <hr>
+        <h3>Generalidades del PI</h3>
+
+        <p>
+          Este proyecto no se centra en la temática (puede ser cursos, inventario, bienestar,
+          biblioteca o cualquier dominio sencillo), sino en que el estudiante demuestre las
+          competencias de cada módulo: <strong>React (front)</strong>, <strong>Spring Boot (back)</strong> y
+          <strong>Nuevas Tecnologías / Python–Pandas</strong>. El foco está en que el front consuma un API real,
+          que el back exponga datos con DTOs y seguridad básica de acceso, y que la data expuesta por el API
+          pueda ser analizada en Python para generar reportes y visualizaciones tipo dashboard.
+        </p>
+
+        <p>
+          <strong>Descripción general:</strong> construir una pequeña plataforma de gestión (ej. “gestión de cursos /
+          usuarios”)
+          donde:
+        </p>
+        <ul>
+          <li>
+            el <strong>front (React)</strong> tenga UI/UX, rutas públicas/privadas, formularios y consumo de servicios,
+          </li>
+          <li>
+            el <strong>back (Spring)</strong> modele entidades JPA, ofrezca endpoints REST y entregue JSON limpio,
+          </li>
+          <li>
+            el <strong>módulo de nuevas tecnologías (Python–Pandas)</strong> tome los datos del API, los analice y
+            genere
+            gráficas/reportes que se muestren en un dashboard.
+          </li>
+        </ul>
+
+        <h5 class="text-primary">
+          Nota clave: <strong>la temática no es lo relevante</strong>; lo relevante es que en cada momento se cumplan
+          los
+          objetivos técnicos de cada materia (front → UI + consumo; back → API + seguridad básica; Python → análisis +
+          visualización).
+        </h5>
+
+        <h4 class="mt-4">MVP por materia</h4>
+        <ul>
+          <li>
+            <strong>React:</strong> login/registro, vista de listado (map), vistas protegidas y formularios,
+            pensando en <strong>mínimo 4 entidades relacionadas</strong> (ej. Usuario, Curso, Módulo,
+            Inscripción). Esto implica exponer rutas (<code>/cursos</code>, <code>/modulos</code>,
+            <code>/inscripciones</code>),
+          </li>
+          <li>
+            <strong>Spring Boot:</strong> modelar al menos <strong>4 entidades JPA</strong> con relaciones
+            1:N y, si aplica, 1:1 (p. ej. Usuario ↔ Curso, Curso ↔ Módulo, Usuario ↔ Inscripción),
+            exponer repositorios con consultas personalizadas (filtrar por usuario, por curso, por fecha),
+            y publicar controladores REST que entreguen DTOs limpios para que el front pueda pintar
+            cada vista sin procesar demasiado.
+          </li>
+          <li>
+            <strong>Nuevas tecnologías (Python–Pandas):</strong> consumir del API para poder cruzar datos (ej. “cuántos
+            módulos ve cada usuario”,
+            “qué cursos tienen más inscripciones”, “actividad por fechas”). Limpiar y unificar esas 4 fuentes en un
+            solo DataFrame maestro y, desde ahí, generar métricas y gráficas para el dashboard.
+          </li>
+        </ul>
+
+        <h4 class="mt-4">Entregables por momentos</h4>
+        <div class="table-responsive">
+          <table class="table table-bordered table-sm align-middle">
+            <thead class="table-light text-center">
+              <tr>
+                <th>Materia</th>
+                <th>Momento 1<br /><small>(diseño / modelo)</small></th>
+                <th>Momento 2<br /><small>(simulación / lógica)</small></th>
+                <th>Momento 3<br /><small>(integración real)</small></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>React</strong></td>
+                <td>
+                  - Maqueta en Bootstrap (login + listado)<br />
+                  - Rutas planteadas<br />
+                  - Forms controlados (sin back)
+                </td>
+                <td>
+                  - Consumo con <code>fetch</code> a json-server<br />
+                  - Capa <code>services/</code><br />
+                  - Rutas privadas con ProtectedRoute
+                </td>
+                <td>
+                  - Conectar a <code>http://localhost:8080/api</code><br />
+                  - Mostrar datos reales (cursos/usuarios)<br />
+                  - Manejo de errores / loading
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Spring Boot</strong></td>
+                <td>
+                  - Entidades JPA (Usuario, Curso)<br />
+                  - Config H2<br />
+                  - Repositorios base
+                </td>
+                <td>
+                  - DTO + MapStruct<br />
+                  - Servicios con validación<br />
+                  - Controladores REST con CORS
+                </td>
+                <td>
+                  - Pruebas en Postman<br />
+                  - Documentación mínima (endpoints)<br />
+                  - Entrega del API al front
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Nuevas Tecnologías (Python–Pandas)</strong></td>
+                <td>
+                  - Definir fuentes de datos (API JSON)<br />
+                  - Estructura de notebook / script<br />
+                  - Variables a analizar
+                </td>
+                <td>
+                  - Consumo del API (requests en Python)<br />
+                  - Limpieza y agregaciones en Pandas<br />
+                  - Generación de gráficas y tablas
+                </td>
+                <td>
+                  - Exportar resultados a dashboard (HTML/JSON)<br />
+                  - Reporte final<br />
+                  - Integrar enlace/reportes al front
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p class="mt-3 fw-bold">
+          Al final el estudiante debe poder decir: “cualquier temática que me pongan, puedo montar el front,
+          exponer el back y analizar la data”. Ese es el objetivo, no casarse con un tema. 💡
+        </p>
+      </section>
+
+      <section class="mt-5">
+        <h3 class="mb-3">Material base (Planeadores + rubrica de evaluación PI)</h3>
+        <p class="text-muted">Haz clic en un ícono para descargar el archivo correspondiente.</p>
+        <div class="row g-3 text-center">
+          <div class="col-6 col-md-3">
+            <button class="btn btn-light border w-100 py-4" onclick="descargarArchivo('planeadorfront2.xlsx')">
+              <i class="bi bi-file-earmark-code fs-1 d-block mb-2"></i>
+              Front (React)
+            </button>
+          </div>
+          <div class="col-6 col-md-3">
+            <button class="btn btn-light border w-100 py-4" onclick="descargarArchivo('planeadorback2.xlsx')">
+              <i class="bi bi-server fs-1 d-block mb-2"></i>
+              Back (Spring)
+            </button>
+          </div>
+          <div class="col-6 col-md-3">
+            <button class="btn btn-light border w-100 py-4" onclick="descargarArchivo('planeadornuevas.xlsx')">
+              <i class="bi bi-bar-chart fs-1 d-block mb-2"></i>
+              Notebook Pandas
+            </button>
+          </div>
+          <div class="col-6 col-md-3">
+            <button class="btn btn-light border w-100 py-4" onclick="descargarArchivo('rubrica.pdf')">
+              <i class="bi bi-file-earmark-text fs-1 d-block mb-2"></i>
+              Instructivo
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-5">
+        <h3 class="mb-3">Rutas de apoyo en Platzi</h3>
+        <p class="text-muted">
+          Estas rutas son solo de refuerzo. La temática del proyecto es flexible: lo clave es que cada submódulo (Front
+          React, Back Spring, Python/Pandas)
+          logre sus objetivos técnicos.
+        </p>
+
+        <div class="table-responsive-sm">
+          <table class="table table-bordered table-sm align-middle small">
+            <thead class="table-light text-center">
+              <tr>
+                <th style="width: 12%">Nivel</th>
+                <th>Front / React</th>
+                <th>Back / Spring Boot</th>
+                <th>Datos / Python – Pandas</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- BÁSICO -->
+              <tr>
+                <td class="text-center fw-bold">Básico</td>
+                <td>
+                  <a href="https://platzi.com/cursos/reactjs/" target="_blank" rel="noopener">Curso de
+                    React.js</a><br />
+                  <a href="https://platzi.com/ruta/desarrollo-frontend-react-js/" target="_blank"
+                    rel="noopener">Desarrollo Frontend con React.js</a><br />
+                  <a href="https://platzi.com/cursos/react-estado/" target="_blank" rel="noopener">React.js: Manejo
+                    Profesional del Estado</a>
+                </td>
+                <td>
+                  <a href="https://platzi.com/cursos/java-spring-boot/" target="_blank" rel="noopener">Curso de Java
+                    Spring Boot</a><br />
+                  <a href="https://platzi.com/cursos/java-spring/" target="_blank" rel="noopener">Curso de Java
+                    Spring</a><br />
+                  <a href="https://platzi.com/ruta/desarrollo-backend-con-java/" target="_blank" rel="noopener">Ruta
+                    Backend con Java</a>
+                </td>
+                <td>
+                  <a href="https://platzi.com/cursos/python-data-science/" target="_blank" rel="noopener">Python para
+                    Ciencia de Datos</a><br />
+                  <a href="https://platzi.com/cursos/matplotlib-seaborn/" target="_blank" rel="noopener">Visualización
+                    con Matplotlib y Seaborn</a><br />
+                  <a href="https://platzi.com/ruta/data-analyst-python/" target="_blank" rel="noopener">Ruta Análisis de
+                    Datos con Python</a>
+                </td>
+              </tr>
+
+              <!-- INTERMEDIO -->
+              <tr>
+                <td class="text-center fw-bold">Intermedio</td>
+                <td>
+                  <a href="https://platzi.com/cursos/react-typescript/" target="_blank" rel="noopener">React.js con
+                    TypeScript</a><br />
+                  <a href="https://platzi.com/cursos/react-router/" target="_blank" rel="noopener">React
+                    Router</a><br />
+                  <a href="https://platzi.com/cursos/react-patrones-render/" target="_blank" rel="noopener">Patrones de
+                    Render y Composición</a>
+                </td>
+                <td>
+                  <a href="https://platzi.com/cursos/java-spring-data/" target="_blank" rel="noopener">Spring Data
+                    JPA</a><br />
+                  <a href="https://platzi.com/cursos/java-spring-security/" target="_blank" rel="noopener">Spring
+                    Security</a><br />
+                  <a href="https://platzi.com/cursos/arquitecturas-limpias/" target="_blank"
+                    rel="noopener">Arquitecturas Limpias</a>
+                </td>
+                <td>
+                  <a href="https://platzi.com/cursos/python-data-science/fundamentos-para-analisis-de-datos-en-numpy-y-pand/"
+                    target="_blank" rel="noopener">Análisis con NumPy y Pandas</a><br />
+                  <a href="https://platzi.com/cursos/python-data-science/filtrado-de-datos-con-condiciones-en-pandas/"
+                    target="_blank" rel="noopener">Filtrado de datos en Pandas</a><br />
+                  <a href="https://platzi.com/cursos/python-data-science/ejercicios-en-numpy/" target="_blank"
+                    rel="noopener">Conexión NumPy + Pandas + Matplotlib</a>
+                </td>
+              </tr>
+
+              <!-- AVANZADO -->
+              <tr>
+                <td class="text-center fw-bold">Avanzado</td>
+                <td>
+                  <a href="https://platzi.com/cursos/react-avanzado/" target="_blank" rel="noopener">Curso de React
+                    Avanzado</a><br />
+                  <a href="https://platzi.com/cursos/react-ssr/" target="_blank" rel="noopener">SSR con
+                    React.js</a><br />
+                  <a href="https://platzi.com/cursos/react-testing-library/" target="_blank" rel="noopener">React
+                    Testing Library</a>
+                </td>
+                <td>
+                  <a href="https://platzi.com/cursos/java-spring-security/quieres-un-curso-de-microservicios-con-java-spring/"
+                    target="_blank" rel="noopener">Microservicios con Spring</a><br />
+                  <a href="https://platzi.com/cursos/java-spring/configurar-spring-boot/" target="_blank"
+                    rel="noopener">Spring Boot: Configuración avanzada</a><br />
+                  <a href="https://platzi.com/blog/que-es-spring-boot/" target="_blank" rel="noopener">Blog “¿Qué es
+                    Spring Boot?”</a>
+                </td>
+                <td>
+                  <a href="https://platzi.com/cursos/python-data-science/proyecto-final-analisis-de-retail/"
+                    target="_blank" rel="noopener">Proyecto final con Pandas (retail)</a><br />
+                  <a href="https://platzi.com/escuela/datos/" target="_blank" rel="noopener">Escuela de IA y
+                    Data</a><br />
+                  <a href="https://platzi.com/cursos/regresion-logistica/" target="_blank" rel="noopener">Regresión
+                    logística con Python</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
+
+    <script>
+      // cambia 'assets/' por la carpeta donde pongas los archivos
+      function descargarArchivo(nombre) {
+        const url = 'assets/' + nombre;
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = nombre;
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+      }
+    </script>
   </div>
-</div>
 
-<div class="container">
-    <section class="mt-4">
-  <h2 class="mb-3">Proyecto integrador</h2>
-  <p>
-    Este proyecto no se centra en la temática (puede ser cursos, inventario, bienestar,
-    biblioteca o cualquier dominio sencillo), sino en que el estudiante demuestre las
-    competencias de cada módulo: <strong>React (front)</strong>, <strong>Spring Boot (back)</strong> y
-    <strong>Nuevas Tecnologías / Python–Pandas</strong>. El foco está en que el front consuma un API real,
-    que el back exponga datos con DTOs y seguridad básica de acceso, y que la data expuesta por el API
-    pueda ser analizada en Python para generar reportes y visualizaciones tipo dashboard.
-  </p>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
 
-  <p><strong>Descripción general:</strong> construir una pequeña plataforma de gestión (ej. “gestión de cursos / usuarios”)
-    donde:
-  </p>
-  <ul>
-    <li>el <strong>front (React)</strong> tenga UI/UX, rutas públicas/privadas, formularios y consumo de servicios,</li>
-    <li>el <strong>back (Spring)</strong> modele entidades JPA, ofrezca endpoints REST y entregue JSON limpio,</li>
-    <li>el <strong>módulo de nuevas tecnologías (Python–Pandas)</strong> tome los datos del API, los analice y genere
-      gráficas/reportes que se muestren en un dashboard.</li>
-  </ul>
-
-  <p class="text-muted">
-    Nota clave: <strong>la temática no es lo relevante</strong>; lo relevante es que en cada momento se cumplan los
-    objetivos técnicos de cada materia (front → UI + consumo; back → API + seguridad básica; Python → análisis + visualización).
-  </p>
-
-  <h4 class="mt-4">MVP por materia</h4>
-<ul>
-  <li>
-    <strong>React:</strong> login/registro, vista de listado (map), vistas protegidas y formularios,
-    pensando en <strong>mínimo 4 entidades relacionadas</strong> (ej. Usuario, Curso, Módulo,
-    Inscripción). Esto implica exponer rutas (<code>/cursos</code>, <code>/modulos</code>, <code>/inscripciones</code>),
-  </li>
-  <li>
-    <strong>Spring Boot:</strong> modelar al menos <strong>4 entidades JPA</strong> con relaciones
-    1:N y, si aplica, 1:1 (p. ej. Usuario ↔ Curso, Curso ↔ Módulo, Usuario ↔ Inscripción),
-    exponer repositorios con consultas personalizadas (filtrar por usuario, por curso, por fecha),
-    y publicar controladores REST que entreguen DTOs limpios para que el front pueda pintar
-    cada vista sin procesar demasiado.
-  </li>
-  <li>
-    <strong>Nuevas tecnologías (Python–Pandas):</strong> consumir del API para poder cruzar datos (ej. “cuántos módulos ve cada usuario”,
-    “qué cursos tienen más inscripciones”, “actividad por fechas”). Limpiar y unificar esas 4 fuentes en un
-    solo DataFrame maestro y, desde ahí, generar métricas y gráficas para el dashboard.
-  </li>
-</ul>
-
-
-  <h4 class="mt-4">Entregables por momentos</h4>
-  <div class="table-responsive">
-    <table class="table table-bordered table-sm align-middle">
-      <thead class="table-light text-center">
-        <tr>
-          <th>Materia</th>
-          <th>Momento 1<br><small>(diseño / modelo)</small></th>
-          <th>Momento 2<br><small>(simulación / lógica)</small></th>
-          <th>Momento 3<br><small>(integración real)</small></th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>React</strong></td>
-          <td>
-            - Maqueta en Bootstrap (login + listado)<br>
-            - Rutas planteadas<br>
-            - Forms controlados (sin back)
-          </td>
-          <td>
-            - Consumo con <code>fetch</code> a json-server<br>
-            - Capa <code>services/</code><br>
-            - Rutas privadas con ProtectedRoute
-          </td>
-          <td>
-            - Conectar a <code>http://localhost:8080/api</code><br>
-            - Mostrar datos reales (cursos/usuarios)<br>
-            - Manejo de errores / loading
-          </td>
-        </tr>
-        <tr>
-          <td><strong>Spring Boot</strong></td>
-          <td>
-            - Entidades JPA (Usuario, Curso)<br>
-            - Config H2<br>
-            - Repositorios base
-          </td>
-          <td>
-            - DTO + MapStruct<br>
-            - Servicios con validación<br>
-            - Controladores REST con CORS
-          </td>
-          <td>
-            - Pruebas en Postman<br>
-            - Documentación mínima (endpoints)<br>
-            - Entrega del API al front
-          </td>
-        </tr>
-        <tr>
-          <td><strong>Nuevas Tecnologías (Python–Pandas)</strong></td>
-          <td>
-            - Definir fuentes de datos (API JSON)<br>
-            - Estructura de notebook / script<br>
-            - Variables a analizar
-          </td>
-          <td>
-            - Consumo del API (requests / fetch en py)<br>
-            - Limpieza y agregaciones en Pandas<br>
-            - Generación de gráficas y tablas
-          </td>
-          <td>
-            - Exportar resultados a dashboard (HTML/JSON)<br>
-            - Reporte final<br>
-            - Integrar enlace/reportes al front
-          </td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <p class="mt-3 fw-bold">
-    Al final el estudiante debe poder decir: “cualquier temática que me pongan, puedo montar el front,
-    exponer el back y analizar la data”. Ese es el objetivo, no casarse con un tema. 💡
-  </p>
-</section>
-
-<section class="mt-5">
-  <h3 class="mb-3">Material base (Planeadores + rubrica de evaluación PI)</h3>
-  <p class="text-muted">Haz clic en un ícono para descargar el archivo correspondiente.</p>
-  <div class="row g-3 text-center">
-    <div class="col-6 col-md-3">
-      <button class="btn btn-light border w-100 py-4" onclick="descargarArchivo('planeadorfront2.xlsx')">
-        <i class="bi bi-file-earmark-code fs-1 d-block mb-2"></i>
-        Front (React)
-      </button>
-    </div>
-    <div class="col-6 col-md-3">
-      <button class="btn btn-light border w-100 py-4" onclick="descargarArchivo('planeadorback2.xlsx')">
-        <i class="bi bi-server fs-1 d-block mb-2"></i>
-        Back (Spring)
-      </button>
-    </div>
-    <div class="col-6 col-md-3">
-      <button class="btn btn-light border w-100 py-4" onclick="descargarArchivo('planeadornuevas.xlsx')">
-        <i class="bi bi-bar-chart fs-1 d-block mb-2"></i>
-        Notebook Pandas
-      </button>
-    </div>
-    <div class="col-6 col-md-3">
-      <button class="btn btn-light border w-100 py-4" onclick="descargarArchivo('rubrica.pdf')">
-        <i class="bi bi-file-earmark-text fs-1 d-block mb-2"></i>
-        Instructivo
-      </button>
-    </div>
-  </div>
-</section>
-
-
-<section class="mt-5">
-  <h3 class="mb-3">Rutas de apoyo en Platzi</h3>
-  <p class="text-muted">
-    Estas rutas son solo de refuerzo. La temática del proyecto es flexible: lo clave es que cada submódulo (Front React, Back Spring, Python/Pandas)
-    logre sus objetivos técnicos.
-  </p>
-
-  <div class="table-responsive-sm">
-    <table class="table table-bordered table-sm align-middle small">
-      <thead class="table-light text-center">
-        <tr>
-          <th style="width: 12%">Nivel</th>
-          <th>Front / React</th>
-          <th>Back / Spring Boot</th>
-          <th>Datos / Python – Pandas</th>
-        </tr>
-      </thead>
-      <tbody>
-        <!-- BÁSICO -->
-        <tr>
-          <td class="text-center fw-bold">Básico</td>
-          <td>
-            <a href="https://platzi.com/cursos/reactjs/" target="_blank" rel="noopener">Curso de React.js</a><br />
-            <a href="https://platzi.com/ruta/desarrollo-frontend-react-js/" target="_blank" rel="noopener">Desarrollo Frontend con React.js</a><br />
-            <a href="https://platzi.com/cursos/react-estado/" target="_blank" rel="noopener">React.js: Manejo Profesional del Estado</a>
-          </td>
-          <td>
-            <a href="https://platzi.com/cursos/java-spring-boot/" target="_blank" rel="noopener">Curso de Java Spring Boot</a><br />
-            <a href="https://platzi.com/cursos/java-spring/" target="_blank" rel="noopener">Curso de Java Spring</a><br />
-            <a href="https://platzi.com/ruta/desarrollo-backend-con-java/" target="_blank" rel="noopener">Ruta Backend con Java</a>
-          </td>
-          <td>
-            <a href="https://platzi.com/cursos/python-data-science/" target="_blank" rel="noopener">Python para Ciencia de Datos</a><br />
-            <a href="https://platzi.com/cursos/matplotlib-seaborn/" target="_blank" rel="noopener">Visualización con Matplotlib y Seaborn</a><br />
-            <a href="https://platzi.com/ruta/data-analyst-python/" target="_blank" rel="noopener">Ruta Análisis de Datos con Python</a>
-          </td>
-        </tr>
-
-        <!-- INTERMEDIO -->
-        <tr>
-          <td class="text-center fw-bold">Intermedio</td>
-          <td>
-            <a href="https://platzi.com/cursos/react-typescript/" target="_blank" rel="noopener">React.js con TypeScript</a><br />
-            <a href="https://platzi.com/cursos/react-router/" target="_blank" rel="noopener">React Router</a><br />
-            <a href="https://platzi.com/cursos/react-patrones-render/" target="_blank" rel="noopener">Patrones de Render y Composición</a>
-          </td>
-          <td>
-            <a href="https://platzi.com/cursos/java-spring-data/" target="_blank" rel="noopener">Spring Data JPA</a><br />
-            <a href="https://platzi.com/cursos/java-spring-security/" target="_blank" rel="noopener">Spring Security</a><br />
-            <a href="https://platzi.com/cursos/arquitecturas-limpias/" target="_blank" rel="noopener">Arquitecturas Limpias</a>
-          </td>
-          <td>
-            <a href="https://platzi.com/cursos/python-data-science/fundamentos-para-analisis-de-datos-en-numpy-y-pand/" target="_blank" rel="noopener">Análisis con NumPy y Pandas</a><br />
-            <a href="https://platzi.com/cursos/python-data-science/filtrado-de-datos-con-condiciones-en-pandas/" target="_blank" rel="noopener">Filtrado de datos en Pandas</a><br />
-            <a href="https://platzi.com/cursos/python-data-science/ejercicios-en-numpy/" target="_blank" rel="noopener">Conexión NumPy + Pandas + Matplotlib</a>
-          </td>
-        </tr>
-
-        <!-- AVANZADO -->
-        <tr>
-          <td class="text-center fw-bold">Avanzado</td>
-          <td>
-            <a href="https://platzi.com/cursos/react-avanzado/" target="_blank" rel="noopener">Curso de React Avanzado</a><br />
-            <a href="https://platzi.com/cursos/react-ssr/" target="_blank" rel="noopener">SSR con React.js</a><br />
-            <a href="https://platzi.com/cursos/react-testing-library/" target="_blank" rel="noopener">React Testing Library</a>
-          </td>
-          <td>
-            <a href="https://platzi.com/cursos/java-spring-security/quieres-un-curso-de-microservicios-con-java-spring/" target="_blank" rel="noopener">Microservicios con Spring</a><br />
-            <a href="https://platzi.com/cursos/java-spring/configurar-spring-boot/" target="_blank" rel="noopener">Spring Boot: Configuración avanzada</a><br />
-            <a href="https://platzi.com/blog/que-es-spring-boot/" target="_blank" rel="noopener">Blog “¿Qué es Spring Boot?”</a>
-          </td>
-          <td>
-            <a href="https://platzi.com/cursos/python-data-science/proyecto-final-analisis-de-retail/" target="_blank" rel="noopener">Proyecto final con Pandas (retail)</a><br />
-            <a href="https://platzi.com/escuela/datos/" target="_blank" rel="noopener">Escuela de IA y Data</a><br />
-            <a href="https://platzi.com/cursos/regresion-logistica/" target="_blank" rel="noopener">Regresión logística con Python</a>
-          </td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-</section>
-
-
-
-<!-- Bootstrap Icons (si no las tienes) -->
-<link
-  rel="stylesheet"
-  href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-/>
-
-<script>
-  // cambia 'assets/' por la carpeta donde pongas los archivos
-  function descargarArchivo(nombre) {
-    const url = 'assets/' + nombre; 
-    const a = document.createElement('a');
-    a.href = url;
-    a.download = nombre; // si quieres forzar nombre
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-  }
-</script>
-
-
-
-</div>
-
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  </body>
 </html>
